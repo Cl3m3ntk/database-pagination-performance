@@ -1,0 +1,3 @@
+database,matched_pairs,cursor_faster,offset_faster,ties,median_offset_ms,median_cursor_ms,wilcoxon_statistic,p_value,rank_biserial_effect,holm_adjusted_p_value,decision
+MySQL,180,150,30,0,4.123450024053454,1.478100020904094,886.0,3.4169322340292212e-25,0.8912216083486801,3.4169322340292212e-25,Reject H0
+MongoDB,180,155,25,0,8.692800009157509,1.0177500662393868,591.0,3.804818785654796e-27,0.9274401473296501,7.609637571309592e-27,Reject H0
